@@ -1,0 +1,124 @@
+% ==========================================================
+% MFG — common preamble, shared by every MFG document
+% Usage, in each main file:
+%     \documentclass[10pt]{article}
+%     \input{mfg_preamble}
+% ==========================================================
+
+% ---------- Page layout ----------
+\usepackage[a4paper, margin=2cm]{geometry}
+
+% ---------- Fonts and encoding ----------
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% ---------- Mathematics ----------
+\usepackage{amsmath, amssymb, amsthm}
+
+% ---------- Figures, colours, links ----------
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=blue
+}
+\usepackage{orcidlink}   % ORCID logo, clickable (loaded after hyperref)
+\graphicspath{{./}{figures/}}
+
+% ---------- Statement environments ----------
+\theoremstyle{plain}
+\newtheorem*{proposition}{Proposition}
+\newtheorem*{lemma}{Lemma}
+
+\theoremstyle{definition}
+\newtheorem*{definition}{Definition}
+\newtheorem*{convention}{Convention}
+
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+% ---------- Work in progress ----------
+% Section or subsection currently being written. Usage:
+%     \section{...}
+%     \begin{inprogress}
+%       ...
+%     \end{inprogress}
+% Remove the environment once the section is validated.
+% The marking (bar and label in the left margin) takes no room on the page:
+% removing the environment does not change the layout.
+\usepackage[color,leftbars]{changebar}
+\definecolor{mfgwip}{RGB}{176,96,0}
+\cbcolor{mfgwip}
+\setlength{\changebarwidth}{2.5pt}
+\setlength{\changebarsep}{10pt}
+\setlength{\marginparwidth}{1.3cm}   % margin notes only, no effect on the text
+\setlength{\marginparsep}{0.55cm}
+\newcommand{\mfgwiplabel}{Work in progress}   % label in the margin
+\newenvironment{inprogress}{%
+  \reversemarginpar\cbstart
+  \marginpar{\raggedleft\hspace{0pt}\scriptsize\bfseries\sffamily\color{mfgwip}\mfgwiplabel}%
+}{\cbend}
+
+% ---------- Question boxes ----------
+% Questions a careful reader may ask, answered in a box that stands apart
+% from the main text. Usage:
+%     \begin{qabox}{Does ... ?}
+%       answer
+%     \end{qabox}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable}
+\usepackage{capt-of}   % \captionof{figure}{...} inside a box
+\definecolor{mfgqa}{RGB}{40,90,150}
+\newcommand{\mfgqalabel}{Question}
+\newtcolorbox{qabox}[1]{
+  enhanced, breakable,
+  colback=mfgqa!5, colframe=mfgqa!70, boxrule=0.6pt, arc=2pt,
+  left=8pt, right=8pt, top=6pt, bottom=6pt,
+  width=0.84\linewidth, center,
+  before skip=10pt, after skip=10pt,
+  colbacktitle=mfgqa!80, coltitle=white,
+  fonttitle=\small\bfseries\sffamily,
+  title={\mfgqalabel. #1}
+}
+
+% ---------- Editorial notes (temporary, for the author) ----------
+% \editnote{text} puts a numbered red mark in the right margin, at the point
+% to be revised, and records the text; \printeditnotes lists the notes in a
+% section "Notes d'édition" (nothing is printed when there is no note).
+\usepackage{marginnote}
+\newcounter{mfgeditnote}
+\definecolor{mfgerr}{RGB}{200,30,30}
+\makeatletter
+\newcommand{\mfg@editnotes}{}
+\newcommand{\mfg@noteitem}[2]{\item[\textcolor{mfgerr}{\textbf{#1.}}] #2}
+\newcommand{\editnote}[1]{%
+  \leavevmode\stepcounter{mfgeditnote}%
+  {\normalmarginpar\marginnote{\colorbox{mfgerr}{\color{white}\scriptsize
+      \bfseries\sffamily\,!\,\arabic{mfgeditnote}\,}}}%
+  \expandafter\g@addto@macro\expandafter\mfg@editnotes\expandafter{%
+    \expandafter\mfg@noteitem\expandafter{\the\value{mfgeditnote}}{#1}}%
+}
+\newcommand{\printeditnotes}{%
+  \ifnum\value{mfgeditnote}>0
+    \clearpage\section*{Notes d'édition}
+    \begin{description}\mfg@editnotes\end{description}
+  \fi}
+\makeatother
+
+% ---------- Title ----------
+% Common title of the series; each document sets only its own subtitle:
+%     \mfgsubtitle{Basics}
+\newcommand{\mfgtitle}{A One-Parameter Family of Functionals\\
+on Triangle Shapes}
+\newcommand{\mfgsubtitle}[1]{\title{\mfgtitle\\[0.8em]\Large #1}}
+
+% ---------- Author and date ----------
+% Author name and ORCID iD (the public e-mail address is on the ORCID page).
+\author{Laurent MIMOUN\,\orcidlink{0009-0001-3093-2816}\\
+  \small \href{https://orcid.org/0009-0001-3093-2816}{https://orcid.org/0009-0001-3093-2816}}
+% Year only
+\date{2026}
