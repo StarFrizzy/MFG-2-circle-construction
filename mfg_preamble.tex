@@ -97,7 +97,7 @@
 \newcommand{\mfg@noteitem}[2]{\item[\textcolor{mfgerr}{\textbf{#1.}}] #2}
 \newcommand{\editnote}[1]{%
   \leavevmode\stepcounter{mfgeditnote}%
-  {\normalmarginpar\marginnote{\colorbox{mfgerr}{\color{white}\scriptsize
+  {\reversemarginpar\marginnote{\colorbox{mfgerr}{\color{white}\scriptsize
       \bfseries\sffamily\,!\,\arabic{mfgeditnote}\,}}}%
   \expandafter\g@addto@macro\expandafter\mfg@editnotes\expandafter{%
     \expandafter\mfg@noteitem\expandafter{\the\value{mfgeditnote}}{#1}}%
