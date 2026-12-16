@@ -106,7 +106,80 @@ permutation
 \subsection{The functional}
 
 \begin{inprogress}
-To be written.
+Let $\lambda > 1$. By the previous subsection,
+$\mathcal{A}_A(\lambda) = \tfrac{1}{2}(\lambda - 1)\lvert \sin 2B \rvert$ and
+$\mathcal{C}_A(\lambda) = \pi(\lambda^2 - 1) = \pi(\lambda - 1)(\lambda + 1)$,
+with $\lambda - 1 > 0$. Hence
+\[
+\mathcal{F}_A(T,\lambda)
+= \frac{\mathcal{A}_A(\lambda)}{\mathcal{C}_A(\lambda)}
+= \frac{\tfrac{1}{2}(\lambda - 1)\lvert \sin 2B \rvert}{\pi(\lambda - 1)(\lambda + 1)}
+= \frac{\lvert \sin 2B \rvert}{2\pi(\lambda + 1)} .
+\]
+By circular permutation,
+$\mathcal{F}_B(T,\lambda) = \lvert \sin 2C \rvert / \bigl(2\pi(\lambda + 1)\bigr)$
+and
+$\mathcal{F}_C(T,\lambda) = \lvert \sin 2A \rvert / \bigl(2\pi(\lambda + 1)\bigr)$,
+so that
+\[
+\mathcal{F}(T,\lambda)
+= \frac{\lvert \sin 2A \rvert + \lvert \sin 2B \rvert + \lvert \sin 2C \rvert}
+       {2\pi(\lambda + 1)} .
+\]
+
+\paragraph{Expression in terms of the area of the triangle.}
+Since $A + B + C = \pi$, at most one angle of the triangle is greater than
+or equal to~$\pi/2$. We first establish two identities.
+
+\emph{Area of the triangle.} The circumradius being~$1$, the law of sines
+gives $BC = 2\sin A$ and $CA = 2\sin B$. Hence
+\[
+\operatorname{Area}(ABC) = \tfrac{1}{2}\, BC \cdot CA \cdot \sin C
+= 2 \sin A \sin B \sin C .
+\]
+
+\emph{A trigonometric identity.} Using $\sin(A + B) = \sin C$ and
+$\cos(A + B) = -\cos C$,
+\begin{align*}
+\sin 2A + \sin 2B &= 2 \sin(A + B) \cos(A - B) = 2 \sin C \cos(A - B), \\
+\sin 2C &= 2 \sin C \cos C = -2 \sin C \cos(A + B),
+\end{align*}
+hence
+\[
+\sin 2A + \sin 2B + \sin 2C
+= 2 \sin C \bigl(\cos(A - B) - \cos(A + B)\bigr)
+= 4 \sin A \sin B \sin C .
+\]
+
+\emph{Non-obtuse triangle.} If $A, B, C \le \pi/2$, then
+$2A, 2B, 2C \in \left]0, \pi\right]$, so the three sines $\sin 2A$,
+$\sin 2B$, $\sin 2C$ are non-negative and the absolute values can be
+removed:
+\[
+\pi(\lambda + 1)\, \mathcal{F}(T,\lambda)
+= \tfrac{1}{2}\,(\sin 2A + \sin 2B + \sin 2C)
+= 2 \sin A \sin B \sin C
+= \operatorname{Area}(ABC).
+\]
+
+\emph{Triangle obtuse at~$A$.} If $A > \pi/2$, then $B, C < \pi/2$, so
+$\sin 2B > 0$, $\sin 2C > 0$ and $\sin 2A < 0$. Hence
+\[
+\lvert \sin 2A \rvert + \lvert \sin 2B \rvert + \lvert \sin 2C \rvert
+= (\sin 2A + \sin 2B + \sin 2C) - 2 \sin 2A
+= 4 \sin A \sin B \sin C - 4 \sin A \cos A .
+\]
+Since $\cos A = -\cos(B + C) = \sin B \sin C - \cos B \cos C$, this sum
+equals $4 \sin A \cos B \cos C$, and therefore, as $\sin B > 0$ and
+$\sin C > 0$,
+\[
+\pi(\lambda + 1)\, \mathcal{F}(T,\lambda)
+= 2 \sin A \cos B \cos C
+= \operatorname{Area}(ABC)\, \cot B \cot C .
+\]
+The cases of a triangle obtuse at~$B$ or at~$C$ follow by circular
+permutation. For a right triangle at~$A$, both expressions agree, since
+$B + C = \pi/2$ gives $\cot B \cot C = 1$.
 \end{inprogress}
 
 \section{Study of the functional}
