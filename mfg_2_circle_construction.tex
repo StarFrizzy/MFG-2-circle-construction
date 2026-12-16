@@ -52,12 +52,57 @@ centre of the circle of radius~$1$ circumscribed about the triangle, this disc
 has radius~$\lambda$.
 \end{itemize}
 In particular, $K_A(\lambda) = K_B(\lambda) = K_C(\lambda)$.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_circle_construction.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_circle_construction.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_circle\_construction.pdf} not yet generated.}}%
+}
+\caption{Circular construction for $\lambda = 1.4$. The points $A_0$, $B_0$, $C_0$ coincide with~$O$; the shape $K_A(1)$ is the disc bounded by the circumscribed circle, and $K_A(1.4)$ is the disc of centre~$O$ whose boundary passes through~$A'$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/2-circle-construction/notebooks/fig_circle_construction.ipynb}{open in Colab}.}
+\label{fig:circle-construction}
+\end{figure}
 \end{inprogress}
 
 \subsection{Crowns and radial areas}
 
 \begin{inprogress}
-To be written.
+Since $K_A(\lambda) = K_B(\lambda) = K_C(\lambda)$ is the disc of centre~$O$
+and radius~$\lambda$, the three crowns are equal:
+\[
+\mathcal{C}_A(\lambda) = \mathcal{C}_B(\lambda) = \mathcal{C}_C(\lambda)
+= \pi\lambda^2 - \pi = \pi(\lambda^2 - 1).
+\]
+
+For the radial area at vertex~$A$, we have $OA = OC = 1$, and the distance
+from~$C$ to the line~$(OA)$ is $CH = \bigl|\sin \widehat{AOC}\bigr|$, where
+$\widehat{AOC} \in [0,\pi]$ denotes the angle between the half-lines $[OA)$
+and $[OC)$. Hence
+\[
+\mathcal{A}_A(\lambda) = \tfrac{1}{2}\,(\lambda - 1)\,\bigl|\sin \widehat{AOC}\bigr| .
+\]
+By the inscribed angle theorem, $\widehat{AOC} = 2B$ if $B \le \pi/2$, and
+$\widehat{AOC} = 2\pi - 2B$ if $B \ge \pi/2$. In both cases
+$\bigl|\sin \widehat{AOC}\bigr| = \lvert \sin 2B \rvert$, and by circular
+permutation
+\[
+\mathcal{A}_A(\lambda) = \tfrac{1}{2}\,(\lambda - 1)\,\lvert \sin 2B \rvert, \qquad
+\mathcal{A}_B(\lambda) = \tfrac{1}{2}\,(\lambda - 1)\,\lvert \sin 2C \rvert, \qquad
+\mathcal{A}_C(\lambda) = \tfrac{1}{2}\,(\lambda - 1)\,\lvert \sin 2A \rvert .
+\]
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_circle_crown_radial.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_circle_crown_radial.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_circle\_crown\_radial.pdf} not yet generated.}}%
+}
+\caption{The same configuration as in Figure~\ref{fig:circle-construction}, with the crown $\mathcal{C}_A(1.4)$ and the triangle $AA'C$, of area $\mathcal{A}_A(1.4)$, highlighted. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/2-circle-construction/notebooks/fig_circle_crown_radial.ipynb}{open in Colab}.}
+\label{fig:circle-crown-radial}
+\end{figure}
 \end{inprogress}
 
 \subsection{The functional}

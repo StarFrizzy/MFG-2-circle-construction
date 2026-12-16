@@ -50,12 +50,57 @@ de centre~$O$ dont le bord passe par $X' = O + \lambda(X - O)$. Le point~$O$
 pour rayon~$\lambda$.
 \end{itemize}
 En particulier, $K_A(\lambda) = K_B(\lambda) = K_C(\lambda)$.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_circle_construction.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_circle_construction.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_circle\_construction.pdf} non encore générée.}}%
+}
+\caption{Construction circulaire pour $\lambda = 1{,}4$. Les points $A_0$, $B_0$, $C_0$ sont confondus avec~$O$~; la forme $K_A(1)$ est le disque limité par le cercle circonscrit, et $K_A(1{,}4)$ est le disque de centre~$O$ dont le bord passe par~$A'$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/2-circle-construction/notebooks/fig_circle_construction.ipynb}{open in Colab}.}
+\label{fig:circle-construction}
+\end{figure}
 \end{inprogress}
 
 \subsection{Couronnes et aires radiales}
 
 \begin{inprogress}
-À rédiger.
+Comme $K_A(\lambda) = K_B(\lambda) = K_C(\lambda)$ est le disque de
+centre~$O$ et de rayon~$\lambda$, les trois couronnes sont égales~:
+\[
+\mathcal{C}_A(\lambda) = \mathcal{C}_B(\lambda) = \mathcal{C}_C(\lambda)
+= \pi\lambda^2 - \pi = \pi(\lambda^2 - 1).
+\]
+
+Pour l'aire radiale au sommet~$A$, on a $OA = OC = 1$, et la distance de~$C$
+à la droite~$(OA)$ est $CH = \bigl|\sin \widehat{AOC}\bigr|$, où
+$\widehat{AOC} \in [0,\pi]$ désigne l'angle entre les demi-droites $[OA)$ et
+$[OC)$. Ainsi
+\[
+\mathcal{A}_A(\lambda) = \tfrac{1}{2}\,(\lambda - 1)\,\bigl|\sin \widehat{AOC}\bigr| .
+\]
+D'après le théorème de l'angle inscrit, $\widehat{AOC} = 2B$ si
+$B \le \pi/2$, et $\widehat{AOC} = 2\pi - 2B$ si $B \ge \pi/2$. Dans les deux
+cas $\bigl|\sin \widehat{AOC}\bigr| = \lvert \sin 2B \rvert$, et par
+permutation circulaire
+\[
+\mathcal{A}_A(\lambda) = \tfrac{1}{2}\,(\lambda - 1)\,\lvert \sin 2B \rvert, \qquad
+\mathcal{A}_B(\lambda) = \tfrac{1}{2}\,(\lambda - 1)\,\lvert \sin 2C \rvert, \qquad
+\mathcal{A}_C(\lambda) = \tfrac{1}{2}\,(\lambda - 1)\,\lvert \sin 2A \rvert .
+\]
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_circle_crown_radial.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_circle_crown_radial.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_circle\_crown\_radial.pdf} non encore générée.}}%
+}
+\caption{La même configuration qu'à la figure~\ref{fig:circle-construction}, avec la couronne $\mathcal{C}_A(1{,}4)$ et le triangle $AA'C$, d'aire $\mathcal{A}_A(1{,}4)$, mis en évidence. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/2-circle-construction/notebooks/fig_circle_crown_radial.ipynb}{open in Colab}.}
+\label{fig:circle-crown-radial}
+\end{figure}
 \end{inprogress}
 
 \subsection{La fonctionnelle}
