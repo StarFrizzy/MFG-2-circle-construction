@@ -190,7 +190,48 @@ that is,
 \]
 The cases of a triangle obtuse at~$B$ or at~$C$ follow by circular
 permutation. For a right triangle at~$A$, both expressions agree, since
-$B + C = \pi/2$ gives $\cot B \cot C = 1$.\editnote{Représentation de~$\mathcal{S}$ en coordonnées barycentriques (ternaire), en plus des coordonnées $(A,B)$~: à étudier, puis décider si elle est utile dans le document.}
+$B + C = \pi/2$ gives $\cot B \cot C = 1$.\editnote{Représentation en coordonnées barycentriques (ternaire)~: plus lisible que les coordonnées $(A,B)$ (symétries et maxima visibles directement). À maîtriser, puis décider quelle représentation prendre par défaut, coordonnées $(A,B)$ ou barycentriques, pour la suite des documents.}
+
+\begin{inprogress}
+Since $\pi(\lambda + 1) > 0$ does not depend on~$T$, the graph of
+$\pi(\lambda + 1)\,\mathcal{S}$ has the same shape as that of~$\mathcal{S}$
+for every $\lambda > 1$. Figure~\ref{fig:S-3d-chambers} shows it on the
+study domain.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_S_3d_chambers.pdf}{%
+  \includegraphics[width=0.7\textwidth]{fig_S_3d_chambers.pdf}%
+}{%
+  \fbox{\parbox{0.6\linewidth}{\centering\small
+    Figure \texttt{fig\_S\_3d\_chambers.pdf} not yet generated.}}%
+}
+\caption{Graph of $\pi(\lambda + 1)\,\mathcal{S} = \tfrac{1}{2}\bigl(\lvert \sin 2A \rvert + \lvert \sin 2B \rvert + \lvert \sin 2C \rvert\bigr)$ on the study domain $A \ge B \ge C$, $A \ge C \ge B$, in the coordinates $(A,B)$. Above the acute triangles the surface is blue, above the obtuse triangles it is orange; in the base plane, the right triangles $A = \pi/2$ lie on the dark red line. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/2-circle-construction/notebooks/fig_S_3d_chambers.ipynb}{open in Colab}.}
+\label{fig:S-3d-chambers}
+\end{figure}
+
+\begin{qabox}{What does the graph look like on the whole domain?}
+The expression of~$\mathcal{S}$ is unchanged by any permutation of the
+angles $A$, $B$, $C$. On the whole domain~$\mathcal{D}$, the graph is
+therefore made of copies of the graph on the study domain, exchanged by the
+reflections in the lines of the isosceles triangles
+(Figure~\ref{fig:S-3d-domain}). The acute triangles lie above the triangle
+of vertices $(\pi/2,0)$, $(\pi/2,\pi/2)$, $(0,\pi/2)$, and the obtuse
+triangles above the three corners of~$\mathcal{D}$.
+
+\begin{center}
+\IfFileExists{figures/questions/fig_S_3d_domain.pdf}{%
+  \includegraphics[width=0.75\linewidth]{questions/fig_S_3d_domain.pdf}%
+}{%
+  \fbox{\parbox{0.6\linewidth}{\centering\small
+    Figure \texttt{fig\_S\_3d\_domain.pdf} not yet generated.}}%
+}
+\captionof{figure}{Graph of $\pi(\lambda + 1)\,\mathcal{S}$ on the whole domain~$\mathcal{D}$, with the same colours as in Figure~\ref{fig:S-3d-chambers}; the boundaries of the six Weyl chambers are dashed in the base plane. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/2-circle-construction/notebooks/questions/fig_S_3d_domain.ipynb}{open in Colab}.}
+\label{fig:S-3d-domain}
+\end{center}
+\end{qabox}
+\end{inprogress}
+
 
 
 \section{Study of the functional}

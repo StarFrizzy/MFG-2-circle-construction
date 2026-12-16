@@ -188,7 +188,48 @@ c'est-à-dire
 \]
 Les cas d'un triangle obtus en~$B$ ou en~$C$ s'en déduisent par permutation
 circulaire. Pour un triangle rectangle en~$A$, les deux expressions
-coïncident, puisque $B + C = \pi/2$ donne $\cot B \cot C = 1$.\editnote{Représentation de~$\mathcal{S}$ en coordonnées barycentriques (ternaire), en plus des coordonnées $(A,B)$~: à étudier, puis décider si elle est utile dans le document.}
+coïncident, puisque $B + C = \pi/2$ donne $\cot B \cot C = 1$.\editnote{Représentation en coordonnées barycentriques (ternaire)~: plus lisible que les coordonnées $(A,B)$ (symétries et maxima visibles directement). À maîtriser, puis décider quelle représentation prendre par défaut, coordonnées $(A,B)$ ou barycentriques, pour la suite des documents.}
+
+\begin{inprogress}
+Comme $\pi(\lambda + 1) > 0$ ne dépend pas de~$T$, le graphe de
+$\pi(\lambda + 1)\,\mathcal{S}$ a la même forme que celui de~$\mathcal{S}$
+pour tout $\lambda > 1$. La figure~\ref{fig:S-3d-chambers} le montre sur le
+domaine d'étude.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_S_3d_chambers.pdf}{%
+  \includegraphics[width=0.7\textwidth]{fig_S_3d_chambers.pdf}%
+}{%
+  \fbox{\parbox{0.6\linewidth}{\centering\small
+    Figure \texttt{fig\_S\_3d\_chambers.pdf} non encore générée.}}%
+}
+\caption{Graphe de $\pi(\lambda + 1)\,\mathcal{S} = \tfrac{1}{2}\bigl(\lvert \sin 2A \rvert + \lvert \sin 2B \rvert + \lvert \sin 2C \rvert\bigr)$ sur le domaine d'étude $A \ge B \ge C$, $A \ge C \ge B$, en coordonnées $(A,B)$. Au-dessus des triangles aigus la surface est bleue, au-dessus des triangles obtus elle est orange~; dans le plan de base, les triangles rectangles $A = \pi/2$ sont sur la ligne rouge foncé. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/2-circle-construction/notebooks/fig_S_3d_chambers.ipynb}{open in Colab}.}
+\label{fig:S-3d-chambers}
+\end{figure}
+
+\begin{qabox}{À quoi ressemble le graphe sur tout le domaine~?}
+L'expression de~$\mathcal{S}$ est inchangée par toute permutation des
+angles $A$, $B$, $C$. Sur tout le domaine~$\mathcal{D}$, le graphe est donc
+formé de copies du graphe sur le domaine d'étude, échangées par les
+symétries par rapport aux droites des triangles isocèles
+(figure~\ref{fig:S-3d-domain}). Les triangles aigus sont au-dessus du
+triangle de sommets $(\pi/2,0)$, $(\pi/2,\pi/2)$, $(0,\pi/2)$, et les
+triangles obtus au-dessus des trois coins de~$\mathcal{D}$.
+
+\begin{center}
+\IfFileExists{figures/questions/fig_S_3d_domain.pdf}{%
+  \includegraphics[width=0.75\linewidth]{questions/fig_S_3d_domain.pdf}%
+}{%
+  \fbox{\parbox{0.6\linewidth}{\centering\small
+    Figure \texttt{fig\_S\_3d\_domain.pdf} non encore générée.}}%
+}
+\captionof{figure}{Graphe de $\pi(\lambda + 1)\,\mathcal{S}$ sur tout le domaine~$\mathcal{D}$, avec les mêmes couleurs qu'à la figure~\ref{fig:S-3d-chambers}~; les limites des six chambres de Weyl sont en pointillés dans le plan de base. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/2-circle-construction/notebooks/questions/fig_S_3d_domain.ipynb}{open in Colab}.}
+\label{fig:S-3d-domain}
+\end{center}
+\end{qabox}
+\end{inprogress}
+
 
 
 \section{Étude de la fonctionnelle}
