@@ -50,6 +50,10 @@ pour rayon~$\lambda$.
 \end{itemize}
 En particulier, $K_A(\lambda) = K_B(\lambda) = K_C(\lambda)$.
 
+On note $\mathcal{S}(T,\lambda)$ la fonctionnelle $\mathcal{F}(T,\lambda)$ de la
+construction circulaire, et $\mathcal{S}_A$, $\mathcal{S}_B$, $\mathcal{S}_C$ ses
+contributions $\mathcal{F}_A$, $\mathcal{F}_B$, $\mathcal{F}_C$.
+
 \begin{figure}[H]
 \centering
 \IfFileExists{figures/fig_circle_construction.pdf}{%
@@ -103,25 +107,25 @@ permutation circulaire
 
 \subsection{La fonctionnelle}
 
-On note $\mathcal{S}(T,\lambda)$ la fonctionnelle $\mathcal{F}(T,\lambda)$ de la
-construction circulaire. Soit $\lambda > 1$. D'après la sous-section précédente,
+Soit $\lambda > 1$. D'après la sous-section précédente,
 $\mathcal{A}_A(\lambda) = \tfrac{1}{2}(\lambda - 1)\lvert \sin 2B \rvert$ et
 $\mathcal{C}_A(\lambda) = \pi(\lambda^2 - 1) = \pi(\lambda - 1)(\lambda + 1)$,
 avec $\lambda - 1 > 0$. Ainsi
 \[
-\mathcal{F}_A(T,\lambda)
+\mathcal{S}_A(T,\lambda)
 = \frac{\mathcal{A}_A(\lambda)}{\mathcal{C}_A(\lambda)}
 = \frac{\tfrac{1}{2}(\lambda - 1)\lvert \sin 2B \rvert}{\pi(\lambda - 1)(\lambda + 1)}
 = \frac{\lvert \sin 2B \rvert}{2\pi(\lambda + 1)} .
 \]
 Par permutation circulaire,
-$\mathcal{F}_B(T,\lambda) = \lvert \sin 2C \rvert / \bigl(2\pi(\lambda + 1)\bigr)$
+$\mathcal{S}_B(T,\lambda) = \lvert \sin 2C \rvert / \bigl(2\pi(\lambda + 1)\bigr)$
 et
-$\mathcal{F}_C(T,\lambda) = \lvert \sin 2A \rvert / \bigl(2\pi(\lambda + 1)\bigr)$,
+$\mathcal{S}_C(T,\lambda) = \lvert \sin 2A \rvert / \bigl(2\pi(\lambda + 1)\bigr)$,
 de sorte que
 \[
 \boxed{\;
 \mathcal{S}(T,\lambda)
+= \mathcal{S}_A + \mathcal{S}_B + \mathcal{S}_C
 = \frac{\lvert \sin 2A \rvert + \lvert \sin 2B \rvert + \lvert \sin 2C \rvert}
        {2\pi(\lambda + 1)}
 \;}
