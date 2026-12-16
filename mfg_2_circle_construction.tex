@@ -14,7 +14,7 @@ The centre~$O$ is the circumcentre of the triangle, the points associated
 with the pairs of vertices are all equal to~$O$, and the shapes are the discs
 centred at~$O$ passing through the points $A'$, $B'$, $C'$. We first describe
 this construction and compute its crowns, its radial areas and the
-associated functional explicitly. We then carry out a complete study of this
+associated functional, denoted~$\mathcal{S}$, explicitly. We then carry out a complete study of this
 functional: its symmetries and the resulting study domain, its dependence on
 the parameter~$\lambda$, its regularity, its expressions along particular
 sections, its critical points and local maxima, its behaviour at the
@@ -29,7 +29,7 @@ centre~$O$ est le centre du cercle circonscrit au triangle, les points
 associés aux paires de sommets sont tous égaux à~$O$, et les formes sont les
 disques de centre~$O$ passant par les points $A'$, $B'$, $C'$. Nous décrivons
 d'abord cette construction, et calculons explicitement ses couronnes, ses
-aires radiales et la fonctionnelle associée. Nous menons ensuite une étude
+aires radiales et la fonctionnelle associée, notée~$\mathcal{S}$. Nous menons ensuite une étude
 complète de cette fonctionnelle~: ses symétries et le domaine d'étude qui en
 résulte, sa dépendance en le paramètre~$\lambda$, sa régularité, ses
 expressions le long de sections particulières, ses points critiques et ses
@@ -106,7 +106,8 @@ permutation
 \subsection{The functional}
 
 \begin{inprogress}
-Let $\lambda > 1$. By the previous subsection,
+We denote by $\mathcal{S}(T,\lambda)$ the functional $\mathcal{F}(T,\lambda)$ of the
+circular construction. Let $\lambda > 1$. By the previous subsection,
 $\mathcal{A}_A(\lambda) = \tfrac{1}{2}(\lambda - 1)\lvert \sin 2B \rvert$ and
 $\mathcal{C}_A(\lambda) = \pi(\lambda^2 - 1) = \pi(\lambda - 1)(\lambda + 1)$,
 with $\lambda - 1 > 0$. Hence
@@ -122,9 +123,11 @@ and
 $\mathcal{F}_C(T,\lambda) = \lvert \sin 2A \rvert / \bigl(2\pi(\lambda + 1)\bigr)$,
 so that
 \[
-\mathcal{F}(T,\lambda)
+\boxed{\;
+\mathcal{S}(T,\lambda)
 = \frac{\lvert \sin 2A \rvert + \lvert \sin 2B \rvert + \lvert \sin 2C \rvert}
-       {2\pi(\lambda + 1)} .
+       {2\pi(\lambda + 1)}
+\;}
 \]
 
 \paragraph{Expression in terms of the area of the triangle.}
@@ -156,10 +159,13 @@ $2A, 2B, 2C \in \left]0, \pi\right]$, so the three sines $\sin 2A$,
 $\sin 2B$, $\sin 2C$ are non-negative and the absolute values can be
 removed:
 \[
-\pi(\lambda + 1)\, \mathcal{F}(T,\lambda)
+\pi(\lambda + 1)\, \mathcal{S}(T,\lambda)
 = \tfrac{1}{2}\,(\sin 2A + \sin 2B + \sin 2C)
-= 2 \sin A \sin B \sin C
-= \operatorname{Area}(ABC).
+= 2 \sin A \sin B \sin C ,
+\]
+that is,
+\[
+\boxed{\;\pi(\lambda + 1)\, \mathcal{S}(T,\lambda) = \operatorname{Area}(ABC)\;}
 \]
 
 \emph{Triangle obtuse at~$A$.} If $A > \pi/2$, then $B, C < \pi/2$, so
@@ -173,9 +179,11 @@ Since $\cos A = -\cos(B + C) = \sin B \sin C - \cos B \cos C$, this sum
 equals $4 \sin A \cos B \cos C$, and therefore, as $\sin B > 0$ and
 $\sin C > 0$,
 \[
-\pi(\lambda + 1)\, \mathcal{F}(T,\lambda)
-= 2 \sin A \cos B \cos C
-= \operatorname{Area}(ABC)\, \cot B \cot C .
+\pi(\lambda + 1)\, \mathcal{S}(T,\lambda) = 2 \sin A \cos B \cos C ,
+\]
+that is,
+\[
+\boxed{\;\pi(\lambda + 1)\, \mathcal{S}(T,\lambda) = \operatorname{Area}(ABC)\, \cot B \cot C\;}
 \]
 The cases of a triangle obtuse at~$B$ or at~$C$ follow by circular
 permutation. For a right triangle at~$A$, both expressions agree, since
@@ -205,12 +213,12 @@ To be written.
 \subsection{Particular sections}
 
 \begin{inprogress}
-To be written. Sections of the graph of~$\mathcal{F}$ by the vertical planes
+To be written. Sections of the graph of~$\mathcal{S}$ by the vertical planes
 containing the vertical line above the vertex $A = \pi$ of the domain. Each
 section corresponds to a fixed ratio $B/C = t$, $t \in \left]0,+\infty\right[$,
 and joins the vertex $A = \pi$ to the side $A = 0$; the limits $t \to 0$ and
 $t \to +\infty$ give the sides $B = 0$ and $C = 0$. These sections include the
-behaviour of~$\mathcal{F}$ at the boundary of the domain.
+behaviour of~$\mathcal{S}$ at the boundary of the domain.
 \end{inprogress}
 
 \subsection{Critical points and local maxima}
